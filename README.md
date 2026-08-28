@@ -9,6 +9,14 @@ Dashboard analítico interativo do Santos FC cobrindo três temporadas completas
 
 ---
 
+## Apresentação
+
+![Visão geral do dashboard do Santos FC](img/apresentacao/dashboard-geral.png)
+
+![Modal do elenco profissional](img/apresentacao/elenco-profissional.png)
+
+---
+
 ## Sobre o Projeto
 
 Projeto pessoal feito por hobby, inspirado em um dashboard semelhante que vi no LinkedIn. A ideia foi reunir **170 partidas** em 3 temporadas e transformar os dados brutos em uma narrativa visual completa sobre o ciclo recente do Santos.
@@ -97,3 +105,5 @@ As fotos do elenco atual foram obtidas via API pública do site oficial do [Sant
 ## Licença
 
 Este projeto é de uso pessoal e educacional. As imagens dos jogadores e do escudo pertencem aos seus respectivos detentores de direitos.
+
+
