@@ -106,4 +106,6 @@ As fotos do elenco atual foram obtidas via API pública do site oficial do [Sant
 
 Este projeto é de uso pessoal e educacional. As imagens dos jogadores e do escudo pertencem aos seus respectivos detentores de direitos.
 
+---
 
+**Autor:** Murilo Roque — [@murilotroque](https://github.com/murilotroque)
