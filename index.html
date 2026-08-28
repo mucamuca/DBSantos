@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciclo Alvinegro 2023–2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/painel.css">
+</head>
+<body>
+
+<div class="canvas" id="canvas">
+
+  <header class="top">
+    <div class="crest" role="img" aria-label="Escudo do Santos Futebol Clube"></div>
+    <div class="title">
+      <h1>SANTOS FC</h1>
+      <div class="sub">Análise do ciclo 2023 · 2024 · 2025 — 170 jogos oficiais</div>
+    </div>
+    <div class="motto">Cem anos de <b>futebol arte</b></div>
+    <div>
+      <div class="loc">◉ <b>Vila Belmiro</b> · Santos, SP</div>
+      <div class="seasons" role="group" aria-label="Selecionar recorte">
+        <button type="button" class="elencoBtn" id="btnElenco"
+                aria-haspopup="dialog" aria-expanded="false">⚪ Elenco</button>
+        <button type="button" class="todosBtn" data-v="todos" aria-pressed="false">Todos</button>
+        <span class="sep"></span>
+        <span class="lbl">Temporada</span>
+        <button type="button" data-v="2023" aria-pressed="false">2023</button>
+        <button type="button" data-v="2024" aria-pressed="false">2024</button>
+        <button type="button" data-v="2025" aria-pressed="true">2025</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="kpis" id="kpis" aria-label="Indicadores"></section>
+
+  <section class="row">
+    <div class="p c3">
+      <h2 id="compTit">Competições</h2>
+      <p class="hint" id="compHint"></p>
+      <div class="comp" id="comps"></div>
+    </div>
+
+    <div class="p c6 wm">
+      <h2 id="curvaTit">Evolução do aproveitamento</h2>
+      <p class="hint" id="curvaHint"></p>
+      <div class="leg" id="legCurva"></div>
+      <div class="chart" id="cCurva"></div>
+      <details class="tw"><summary>Ver dados em tabela</summary><div class="twrap" id="tCurva"></div></details>
+    </div>
+
+    <div class="p c3 vilap">
+      <div class="vphoto" role="img" aria-label="Estádio Urbano Caldeira, a Vila Belmiro"><span>Vila Belmiro</span></div>
+      <div class="vbody">
+        <h2>Campanha na Vila</h2>
+        <p class="hint" id="vilaHint"></p>
+        <div class="vila" id="vila"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="p c3" data-vista="ano">
+      <h2>Mandante x Visitante</h2>
+      <p class="hint">Onde os pontos foram conquistados</p>
+      <div class="leg" id="legMando"></div>
+      <div class="chart" id="cMandoAp"></div>
+      <div class="mtab" id="mtab"></div>
+    </div>
+
+    <div class="p c3" data-vista="todos">
+      <h2>O ciclo em três atos<span class="n2">aproveitamento · saldo de gols</span></h2>
+      <div class="chart" id="cCiclo"></div>
+    </div>
+
+    <div class="p c3" data-vista="ano">
+      <h2>Gols por competição<span class="n2">marcados e sofridos</span></h2>
+      <div class="leg" id="legGols" style="margin-top:7px"></div>
+      <div class="chart" id="cGols"></div>
+    </div>
+
+    <div class="p c3" data-vista="todos">
+      <h2>Casa x fora nos três anos<span class="n2">aproveitamento</span></h2>
+      <div class="leg" id="legDum"></div>
+      <div class="chart" id="cDum"></div>
+    </div>
+
+    <div class="p c3">
+      <h2>Carrascos<span class="n2">vitórias sobre o Santos</span></h2>
+      <div class="rank" id="carr"></div>
+    </div>
+
+    <div class="p c3">
+      <h2 id="resTit">Melhores e piores</h2>
+      <div class="res" id="res"></div>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="p c8">
+      <h2 id="artTit">Artilheiros<span class="n2" id="artHint"></span></h2>
+      <div class="artstrip" id="art"></div>
+    </div>
+    <div class="p c4">
+      <h2 id="sumTit">Resumo da temporada</h2>
+      <p class="hint" id="sumHint"></p>
+      <ul class="sum" id="sum"></ul>
+    </div>
+  </section>
+
+  <div class="modal" id="modalElenco" role="dialog" aria-modal="true"
+       aria-labelledby="mTitulo" hidden>
+    <div class="mhead">
+      <div>
+        <h2 id="mTitulo">Elenco profissional</h2>
+        <p class="msub" id="mSub"></p>
+      </div>
+      <button type="button" class="mclose" id="btnFechar" aria-label="Fechar">✕</button>
+    </div>
+    <div class="mtabs" id="mTabs" role="tablist"></div>
+    <div class="mbody"><div class="mgrid" id="mGrid"></div></div>
+    <p class="mfoot">Fotos oficiais do elenco masculino · santosfc.com.br</p>
+  </div>
+
+  <footer class="foot">
+    <span>FONTE: <b>oGol/zerozero, Wikipédia, CBF, FPF, ESPN, Sofascore</b> · base própria de 170 jogos, conferida jogo a jogo</span>
+    <span>NÃO COBERTO: gols por período, impacto do 1º gol e intervalo x final — exigem o minuto de cada gol</span>
+    <span><b>PAINEL ANALÍTICO NÃO OFICIAL</b> · 2023–2025</span>
+  </footer>
+</div>
+
+<script src="js/dados.js"></script>
+<script src="js/painel.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Imagens-fonte brutas (usadas apenas no build)
+dados/fontes-img/
+
+# Dashboard single-file (1MB+, gerado pelo build)
+santos_dashboard.html
+
+# Claude Code
+.claude/

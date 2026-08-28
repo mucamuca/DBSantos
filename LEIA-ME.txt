@@ -1,0 +1,22 @@
+Painel Santos FC — Ciclo Alvinegro 2023-2025
+=============================================
+
+DUAS FORMAS DE ABRIR
+--------------------
+  index.html                Versao separada (dev). Precisa de servidor local
+                            porque carrega css/, js/ e img/ por caminho relativo.
+                            Rodar: python -m http.server 8777
+                            Abrir: http://localhost:8777/index.html
+
+  santos_dashboard.html     Versao unica, tudo embutido. Abre com duplo clique.
+                            E a mesma coisa publicada no artifact do Claude.
+
+ESTRUTURA
+---------
+  index.html                pagina principal
+  css/painel.css            estilos
+  js/dados.js               D (170 jogos), META, CAMP, ART, PUB, SUM, FOTOS, ELENCO
+  js/painel.js              render, filtros, modal do elenco
+  img/                      brasao.png, vila.jpg, jogadores/*, elenco/*
+  dados/                    CSVs de partidas + fontes originais das imagens
+  .claude/launch.json       configuracao do servidor local
